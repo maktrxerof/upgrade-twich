@@ -703,6 +703,42 @@
       .stat-card { border-radius: 3px 14px 3px 14px; }
       .feed-row { border-radius: 3px 12px 3px 12px; }
     }
+    @media (min-width: 821px) and (max-width: 1190px) {
+      .layout { max-width: 1060px; }
+      .sidebar { min-height: 62px; height: 62px; }
+      .nav-tab { width: 118px; min-height: 46px; padding-inline: 6px; }
+      .nav-tab > span:last-child { font-size: 10px; }
+      .chat-bar {
+        grid-template-columns: 116px 86px 98px;
+        width: 306px;
+      }
+      .header { grid-template-columns: minmax(180px, 1fr) 260px minmax(180px, 1fr); }
+      .header-spacer { max-width: 220px; justify-self: end; line-height: 1.25; }
+      .stage { grid-template-columns: 190px 280px 190px; gap: 10px; }
+      .dial-wrap { width: 260px; height: 260px; }
+      .arc { width: 228px; height: 228px; }
+      .slot { min-height: 290px; padding-inline: 10px; }
+      .slot-name { max-width: 170px; overflow-wrap: anywhere; font-size: 16px; }
+      .slot-pts { max-width: 170px; line-height: 1.25; }
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .item { min-width: 0; min-height: 68px; }
+      .item-name { overflow-wrap: anywhere; line-height: 1.15; }
+    }
+    @media (min-width: 821px) {
+      .logo, .nick-wrap, .header-spacer, .slot, .item, .box, .nav-tab {
+        min-width: 0;
+      }
+      .logo { flex-wrap: wrap; }
+      .logo > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+      .nick { min-width: 0; }
+      .item-name, .slot-name, .slot-pts, .header-spacer, .chat-status {
+        overflow-wrap: anywhere;
+        word-break: normal;
+      }
+      .slot-tag { max-width: 100%; text-align: center; }
+      .item-top { gap: 5px; }
+      .item-top > span:last-child { white-space: nowrap; flex-shrink: 0; }
+    }
   </style>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
@@ -831,7 +867,7 @@
     const SUPABASE_ANON_KEY = "sb_publishable_lFafrQZOPlc3zp2xkIF-5A_gtHfr_Mo";
 
     const ICONS = {
-      chatter: '<svg viewBox="0 0 36 36" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="12.5" r="5"/><path d="M8.5 28c1.5-6 17.5-6 19 0"/><path d="M13 7.5l-2-3M23 7.5l2-3"/></svg>',
+      chatter: '<svg viewBox="0 0 36 36" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="13" r="5"/><path d="M8.5 28c1.5-6 17.5-6 19 0"/></svg>',
       artist: '<svg viewBox="0 0 36 36" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 27l6-18 12 12-18 6z"/><path d="M14 9l14-4 4 4-4 14-14-14z"/><circle cx="25" cy="15" r="2"/></svg>',
       vip: '<svg viewBox="0 0 36 36" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10l5 16h12l5-16-7 5-4-7-4 7-7-5z"/><path d="M12 26h12"/></svg>',
       mod: '<svg viewBox="0 0 36 36" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 5l11 5v7c0 7-4 12-11 15C11 29 7 24 7 17v-7l11-5z"/><path d="M13 18l3.5 3.5L24 14"/></svg>',
