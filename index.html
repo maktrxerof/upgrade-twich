@@ -654,7 +654,7 @@
       .header {
         min-height: 72px;
         margin: 0 0 8px;
-        grid-template-columns: 1fr 300px 1fr;
+        grid-template-columns: minmax(180px, 1fr) 300px 380px;
         border: 0;
         border-radius: 4px 4px 22px 22px;
         background: rgba(12,7,9,.72);
@@ -743,11 +743,11 @@
         width: 354px;
         max-width: 354px;
       }
-      .header { grid-template-columns: minmax(180px, 1fr) 260px minmax(180px, 1fr); }
+      .header { grid-template-columns: minmax(180px, 1fr) 260px 300px; }
       .header-spacer {
-        width: 280px;
-        max-width: 280px;
-        min-width: 280px;
+        width: 300px;
+        max-width: 300px;
+        min-width: 300px;
         justify-self: end;
         line-height: 1.12;
       }
@@ -795,9 +795,9 @@
         width: 118px;
       }
       .header-spacer {
-        width: 320px;
-        max-width: 320px;
-        min-width: 320px;
+        width: 380px;
+        max-width: 380px;
+        min-width: 380px;
         min-height: 52px;
         height: auto;
         display: flex;
@@ -805,13 +805,14 @@
         justify-content: flex-end;
         padding: 8px 10px;
         box-sizing: border-box;
-        font-size: 9px;
+        font-size: 11px;
         line-height: 1.18;
-        text-align: right;
+        text-align: center;
+        justify-content: center;
         overflow-wrap: anywhere;
-        white-space: normal;
-        word-break: normal;
-        overflow: hidden;
+        white-space: nowrap;
+        word-break: keep-all;
+        overflow: visible;
       }
       .stage {
         grid-template-columns: 230px 330px 230px;
@@ -1685,9 +1686,9 @@
       } else if (currentMode === "bans") {
         riskInfo.textContent = "Луз: Бан (срок решает стример)";
       } else if (currentMode === "timeout") {
-        riskInfo.textContent = `Луз: отстранение ${getBanMinutes(toItem, nextAttempt)} мин`;
+        riskInfo.textContent = `Отстранение ${getBanMinutes(toItem, nextAttempt)} мин`;
       } else if (list.indexOf(fromItem) === 0) {
-        riskInfo.textContent = `Луз: отстранение ${getBanMinutes(toItem, nextAttempt)} мин`;
+        riskInfo.textContent = `Отстранение ${getBanMinutes(toItem, nextAttempt)} мин`;
       } else {
         riskInfo.textContent = `Луз: снятие «${fromItem.name}»`;
       }
