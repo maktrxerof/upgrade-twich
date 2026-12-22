@@ -740,6 +740,75 @@
       .item-top > span:last-child { white-space: nowrap; flex-shrink: 0; }
     }
 
+    @media (min-width: 821px) {
+      .sidebar {
+        padding-inline: 6px;
+      }
+      .nav-tab {
+        width: 124px;
+        flex-shrink: 1;
+      }
+      .chat-bar {
+        grid-template-columns: 118px 88px 100px;
+        width: 318px;
+        max-width: 318px;
+      }
+      .chat-bar .chat-input {
+        min-width: 0;
+        width: 118px;
+      }
+      .header-spacer {
+        max-width: 230px;
+        min-width: 0;
+      }
+      .stage {
+        grid-template-columns: 200px 300px 200px;
+        gap: 12px;
+      }
+      .slot-name {
+        max-width: 180px;
+        min-height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-inline: auto;
+        text-align: center;
+        overflow-wrap: anywhere;
+        line-height: 1.12;
+      }
+      .slot-pts {
+        max-width: 180px;
+        margin-inline: auto;
+        text-align: center;
+        overflow-wrap: anywhere;
+      }
+      .item-name {
+        max-width: 100%;
+        min-height: 30px;
+        display: flex;
+        align-items: center;
+        overflow-wrap: anywhere;
+        word-break: normal;
+        line-height: 1.12;
+      }
+      .item-top {
+        min-width: 0;
+      }
+      .upgrade-btn {
+        min-height: 48px;
+        height: auto;
+        white-space: normal;
+        line-height: 1.1;
+      }
+      .controls-row {
+        min-width: 0;
+      }
+      .controls-row .chip {
+        white-space: nowrap;
+        font-size: 10px;
+      }
+    }
+
     @media (max-width: 820px) {
       body { padding: 8px; }
       .layout {
@@ -938,7 +1007,7 @@
         <span id="chatStatus" class="chat-status">Чат не подключён</span>
       </div>
 
-      <div id="sideFoot" class="side-foot">Апгрейдер Твич · maktraxer</div>
+      <div id="sideFoot" class="side-foot">Апгрейдер Твич · maktraxer_of</div>
     </aside>
 
     <main class="main-col">
@@ -948,7 +1017,7 @@
             <span id="logoBadge" class="logo-badge">TWITCH</span>
             <span id="modeTitle">Апгрейдер Твич</span>
           </div>
-          <div id="byline" class="byline">made by maktraxer</div>
+          <div id="byline" class="byline">made by maktraxer_of</div>
         </div>
 
         <div class="nick-wrap">
@@ -1022,7 +1091,7 @@
         </div>
       </div>
 
-      <div id="footerText" class="footer">Апгрейдер Твич · made by maktraxer</div>
+      <div id="footerText" class="footer">Апгрейдер Твич · made by maktraxer_of</div>
     </main>
   </div>
   <script>
@@ -1528,10 +1597,10 @@
       document.querySelector('[data-tab-ico="history"]').innerHTML = kotost ? ICONS.cat : ICONS.list;
       document.getElementById("nickIco").innerHTML = kotost ? ICONS.cat : ICONS.user;
       document.getElementById("logoBadge").textContent = kotost ? "КОТОСТЬ" : "TWITCH";
-      document.getElementById("byline").textContent = kotost ? "режим котости" : "made by maktraxer";
+      document.getElementById("byline").textContent = kotost ? "режим котости" : "made by maktraxer_of";
       document.getElementById("chanceSub").textContent = kotost ? "Котость" : "Шанс";
-      document.getElementById("sideFoot").textContent = kotost ? "Котость · Апгрейдер Твич" : "Апгрейдер Твич · maktraxer";
-      document.getElementById("footerText").textContent = kotost ? "Котость · награда: Бан навсегда" : "Апгрейдер Твич · made by maktraxer";
+      document.getElementById("sideFoot").textContent = kotost ? "Котость · Апгрейдер Твич" : "Апгрейдер Твич · maktraxer_of";
+      document.getElementById("footerText").textContent = kotost ? "Котость · награда: Бан навсегда" : "Апгрейдер Твич · made by maktraxer_of";
     }
     function render() {
       const m = modeObj();
