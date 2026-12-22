@@ -616,20 +616,20 @@
         background: radial-gradient(circle, rgba(255,38,74,.17), rgba(255,255,255,.025));
       }
       .chat-bar {
-        height: 58px;
+        height: 64px;
         margin: 0 0 0 auto;
         padding: 0 4px 0 10px;
         border: 0;
         border-left: 1px solid rgba(255,255,255,.07);
         display: grid;
-        grid-template-columns: 126px 92px 118px;
-        grid-template-rows: 25px 25px;
+        grid-template-columns: 126px 118px 118px;
+        grid-template-rows: 29px 29px;
         gap: 4px 6px;
         align-items: center;
       }
-      .chat-bar .chat-input { grid-row: 1 / 3; height: 44px; border-radius: 4px; }
-      .chat-bar .chip { height: 22px; padding: 2px 7px; border-radius: 4px; font-size: 9px; }
-      .chat-status { grid-column: 3; font-size: 9px; text-align: right; }
+      .chat-bar .chat-input { grid-row: 1 / 3; height: 58px; border-radius: 5px; }
+      .chat-bar .chip { height: 29px; min-width: 118px; padding: 4px 8px; border-radius: 5px; font-size: 10px; white-space: normal; line-height: 1.05; }
+      .chat-status { grid-column: 3; font-size: 9px; text-align: right; min-height: 29px; display: flex; align-items: center; justify-content: flex-end; }
       .main-col { flex: 1; }
       .header {
         min-height: 72px;
@@ -719,12 +719,12 @@
       .nav-tab { width: 112px; min-height: 52px; padding-inline: 5px; }
       .nav-tab > span:last-child { font-size: 10px; }
       .chat-bar {
-        grid-template-columns: 112px 88px 100px;
-        width: 318px;
-        max-width: 318px;
+        grid-template-columns: 112px 118px 118px;
+        width: 354px;
+        max-width: 354px;
       }
       .header { grid-template-columns: minmax(180px, 1fr) 260px minmax(180px, 1fr); }
-      .header-spacer { max-width: 220px; justify-self: end; line-height: 1.25; }
+      .header-spacer { max-width: 260px; justify-self: end; line-height: 1.25; }
       .stage { grid-template-columns: 210px 300px 210px; gap: 10px; }
       .dial-wrap { width: 260px; height: 260px; }
       .arc { width: 228px; height: 228px; }
@@ -760,21 +760,29 @@
         flex-shrink: 1;
       }
       .chat-bar {
-        grid-template-columns: 118px 88px 100px;
-        width: 318px;
-        max-width: 318px;
+        grid-template-columns: 118px 118px 118px;
+        width: 366px;
+        max-width: 366px;
       }
       .chat-bar .chat-input {
         min-width: 0;
         width: 118px;
       }
       .header-spacer {
-        max-width: 230px;
+        max-width: 260px;
         min-width: 0;
+        min-height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        font-size: 10.5px;
+        line-height: 1.25;
+        text-align: right;
+        overflow-wrap: anywhere;
       }
       .stage {
-        grid-template-columns: 200px 300px 200px;
-        gap: 12px;
+        grid-template-columns: 230px 330px 230px;
+        gap: 14px;
       }
       .slot-name {
         width: 100%;
