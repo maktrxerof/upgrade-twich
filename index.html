@@ -468,6 +468,11 @@
       position: relative;
       overflow: hidden;
     }
+    .header-spacer.compact {
+      font-size: 8px;
+      line-height: 1.08;
+      padding-inline: 7px;
+    }
     .stat-card::after {
       content: "";
       position: absolute;
@@ -740,9 +745,9 @@
       }
       .header { grid-template-columns: minmax(180px, 1fr) 260px minmax(180px, 1fr); }
       .header-spacer {
-        width: 240px;
-        max-width: 240px;
-        min-width: 240px;
+        width: 280px;
+        max-width: 280px;
+        min-width: 280px;
         justify-self: end;
         line-height: 1.12;
       }
@@ -790,19 +795,23 @@
         width: 118px;
       }
       .header-spacer {
-        width: 280px;
-        max-width: 280px;
-        min-width: 280px;
-        min-height: 48px;
-        height: 48px;
+        width: 320px;
+        max-width: 320px;
+        min-width: 320px;
+        min-height: 52px;
+        height: auto;
         display: flex;
         align-items: center;
         justify-content: flex-end;
-        font-size: 9.5px;
-        line-height: 1.12;
+        padding: 8px 10px;
+        box-sizing: border-box;
+        font-size: 9px;
+        line-height: 1.18;
         text-align: right;
         overflow-wrap: anywhere;
         white-space: normal;
+        word-break: normal;
+        overflow: hidden;
       }
       .stage {
         grid-template-columns: 230px 330px 230px;
@@ -1682,7 +1691,7 @@
       } else {
         riskInfo.textContent = `Луз: снятие «${fromItem.name}»`;
       }
-      riskInfo.style.fontSize = riskInfo.textContent.length > 42 ? "8px" : "";
+      riskInfo.classList.toggle("compact", riskInfo.textContent.length > 36);
 
       paintSlot(fromSlot, kotost ? "Котость" : (currentMode === "bans" ? "Сейчас" : "Ставка"), fromItem, kotost);
       paintSlot(toSlot, kotost ? "Награда" : "Цель", toItem, kotost);
