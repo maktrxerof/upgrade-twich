@@ -649,18 +649,16 @@
       .header-spacer { border-radius: 3px 14px 3px 14px; border: 1px solid var(--line); }
       .stage {
         min-height: 390px;
-        grid-template-columns: 210px 330px 210px;
+        grid-template-columns: 230px 340px 230px;
         justify-content: center;
-        gap: 18px;
+        gap: 14px;
         margin-bottom: 8px;
         border: 0;
         border-radius: 22px 4px 22px 4px;
-        background:
-          linear-gradient(90deg, transparent 49.88%, rgba(255,255,255,.035) 49.88% 50.12%, transparent 50.12%),
-          rgba(10,6,7,.78);
+        background: rgba(10,6,7,.78);
         backdrop-filter: blur(16px);
         box-shadow: 0 24px 60px rgba(0,0,0,.46), inset 0 1px 0 rgba(255,255,255,.035);
-        clip-path: polygon(0 14px,14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);
+        clip-path: none;
       }
       .slot {
         min-height: 310px;
@@ -670,7 +668,7 @@
         background:
           linear-gradient(145deg, rgba(255,255,255,.035), transparent 38%),
           rgba(16,9,12,.88);
-        clip-path: polygon(0 18px,18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%);
+        clip-path: none;
       }
       .slot-glyph { border-radius: 4px; transform: rotate(45deg); }
       .slot-glyph svg { transform: rotate(-45deg); }
@@ -678,7 +676,7 @@
       .arc { width: 244px; height: 244px; padding: 10px; border-radius: 50%; }
       .core { border-radius: 50%; background: radial-gradient(circle, #241219 0%, #090607 72%); }
       .ticks { mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); }
-      .upgrade-btn { border-radius: 4px 16px 4px 16px; clip-path: polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%); }
+      .upgrade-btn { border-radius: 8px; clip-path: none; }
       .inventories { gap: 8px; margin-bottom: 8px; }
       .box {
         border: 0;
@@ -714,7 +712,7 @@
       }
       .header { grid-template-columns: minmax(180px, 1fr) 260px minmax(180px, 1fr); }
       .header-spacer { max-width: 220px; justify-self: end; line-height: 1.25; }
-      .stage { grid-template-columns: 190px 280px 190px; gap: 10px; }
+      .stage { grid-template-columns: 210px 300px 210px; gap: 10px; }
       .dial-wrap { width: 260px; height: 260px; }
       .arc { width: 228px; height: 228px; }
       .slot { min-height: 290px; padding-inline: 10px; }
