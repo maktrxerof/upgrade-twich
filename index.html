@@ -629,7 +629,22 @@
       }
       .chat-bar .chat-input { grid-row: 1 / 3; height: 58px; border-radius: 5px; }
       .chat-bar .chip { height: 29px; min-width: 118px; padding: 4px 8px; border-radius: 5px; font-size: 10px; white-space: normal; line-height: 1.05; }
-      .chat-status { grid-column: 3; font-size: 9px; text-align: right; min-height: 29px; display: flex; align-items: center; justify-content: flex-end; }
+      .chat-status {
+        grid-column: 2 / 4;
+        grid-row: 2;
+        width: 100%;
+        min-height: 29px;
+        height: 29px;
+        overflow: hidden;
+        font-size: 8.5px;
+        line-height: 1.15;
+        text-align: center;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
       .main-col { flex: 1; }
       .header {
         min-height: 72px;
@@ -724,7 +739,13 @@
         max-width: 354px;
       }
       .header { grid-template-columns: minmax(180px, 1fr) 260px minmax(180px, 1fr); }
-      .header-spacer { max-width: 260px; justify-self: end; line-height: 1.25; }
+      .header-spacer {
+        width: 240px;
+        max-width: 240px;
+        min-width: 240px;
+        justify-self: end;
+        line-height: 1.12;
+      }
       .stage { grid-template-columns: 210px 300px 210px; gap: 10px; }
       .dial-wrap { width: 260px; height: 260px; }
       .arc { width: 228px; height: 228px; }
@@ -769,16 +790,19 @@
         width: 118px;
       }
       .header-spacer {
-        max-width: 260px;
-        min-width: 0;
-        min-height: 42px;
+        width: 280px;
+        max-width: 280px;
+        min-width: 280px;
+        min-height: 48px;
+        height: 48px;
         display: flex;
         align-items: center;
         justify-content: flex-end;
-        font-size: 10.5px;
-        line-height: 1.25;
+        font-size: 9.5px;
+        line-height: 1.12;
         text-align: right;
         overflow-wrap: anywhere;
+        white-space: normal;
       }
       .stage {
         grid-template-columns: 230px 330px 230px;
@@ -1658,6 +1682,7 @@
       } else {
         riskInfo.textContent = `Луз: снятие «${fromItem.name}»`;
       }
+      riskInfo.style.fontSize = riskInfo.textContent.length > 42 ? "8px" : "";
 
       paintSlot(fromSlot, kotost ? "Котость" : (currentMode === "bans" ? "Сейчас" : "Ставка"), fromItem, kotost);
       paintSlot(toSlot, kotost ? "Награда" : "Цель", toItem, kotost);
