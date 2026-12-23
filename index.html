@@ -784,7 +784,12 @@
       .nav-tab {
         width: 124px;
         flex-shrink: 1;
+        flex-direction: column;
+        gap: 1px;
+        padding: 2px 3px;
       }
+      .nav-tab > span:last-child { white-space: nowrap; }
+      .ico-box { width: 28px; height: 28px; }
       .chat-bar {
         grid-template-columns: 118px 118px 118px;
         width: 366px;
